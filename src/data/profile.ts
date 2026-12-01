@@ -83,12 +83,12 @@ export const skills: { name: string; family: Family; level: 1 | 2 | 3 }[] = [
 /** Home hero copy. Plain and concrete: what he builds, and proof it works. */
 export const heroCopy = {
   title: {
-    en: ['The complete infrastructure & data systems', 'behind omics and health data.'],
-    es: ['La infraestructura y los sistemas de datos', 'detrás de los datos ómicos y de salud.'],
+    en: ['Bioinformatics infrastructure and deployment', 'for large-scale health & omics analysis.'],
+    es: ['Infraestructura y despliegue bioinformático', 'para análisis ómicos y de salud a gran escala.'],
   },
   lead: {
-    en: 'I run the CIBERINFEC bioinformatics platform: pipelines, HPC, a data hub and APIs used by national pathogen surveillance networks in Spain.',
-    es: 'Dirijo la plataforma de bioinformática de CIBERINFEC: pipelines, HPC, un data hub y APIs que usan redes nacionales de vigilancia de patógenos en España.',
+    en: 'Leading the CIBERINFEC bioinformatics platform: pipelines, HPC, a data hub and APIs used by national pathogen surveillance networks in Spain.',
+    es: 'Al frente de la plataforma de bioinformática de CIBERINFEC: pipelines, HPC, un data hub y APIs que usan redes nacionales de vigilancia de patógenos en España.',
   },
   offerTitle: { en: 'What I can take on', es: 'Qué puedo asumir' },
 };
